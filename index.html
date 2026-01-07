@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator CASIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="calculator-header">
+            <div class="brand">iphon</div>
+            <div class="solar-panel"></div>
+            <div class="model">MX-12B</div>
+        </div>
+        
+        <div class="display-container">
+            <div class="display">
+                <div class="display-text" id="display">0</div>
+            </div>
+        </div>
+        
+        <div class="buttons-grid">
+            <!-- Row 1 -->
+            <button class="btn memory" onclick="clearMemory()">MC</button>
+            <button class="btn memory" onclick="recallMemory()">MR</button>
+            <button class="btn memory" onclick="subtractMemory()">M-</button>
+            <button class="btn function" onclick="percentage()">%</button>
+            <button class="btn memory" onclick="addMemory()">MU</button>
+            
+            <!-- Row 2 -->
+            <button class="btn function" onclick="plusMinus()">+/-</button>
+            <button class="btn number" onclick="inputNumber('7')">7</button>
+            <button class="btn number" onclick="inputNumber('8')">8</button>
+            <button class="btn number" onclick="inputNumber('9')">9</button>
+            <button class="btn operator" onclick="inputOperator('÷')">÷</button>
+            
+            <!-- Row 3 -->
+            <button class="btn function arrow" onclick="backspace()">◄</button>
+            <button class="btn number" onclick="inputNumber('4')">4</button>
+            <button class="btn number" onclick="inputNumber('5')">5</button>
+            <button class="btn number" onclick="inputNumber('6')">6</button>
+            <button class="btn operator" onclick="inputOperator('×')">×</button>
+            
+            <!-- Row 4 -->
+            <button class="btn clear" onclick="clearAll()">C/AC</button>
+            <button class="btn number" onclick="inputNumber('1')">1</button>
+            <button class="btn number" onclick="inputNumber('2')">2</button>
+            <button class="btn number" onclick="inputNumber('3')">3</button>
+            <button class="btn operator" onclick="inputOperator('-')">-</button>
+            
+            <!-- Row 5 -->
+            <button class="btn number zero" onclick="inputNumber('0')">0</button>
+            <button class="btn number" onclick="inputNumber('00')">00</button>
+            <button class="btn number" onclick="inputDecimal()">.</button>
+            <button class="btn equals" onclick="calculate()">=</button>
+            <button class="btn operator plus" onclick="inputOperator('+')">+</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
